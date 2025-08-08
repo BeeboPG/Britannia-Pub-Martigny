@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+
+<body>
+    <header class="animate__animated animate__fadeIn">
+        <h1>Britannia Pub</h1>
+        <nav>
+            <button class="menu-btn active" data-category="entrees">Entrées</button>
+            <button class="menu-btn" data-category="plats">Plats</button>
+            <button class="menu-btn" data-category="desserts">Desserts</button>
+            <button class="menu-btn" data-category="boissons">Boissons</button>
+        </nav>
+    </header>
+
+    <main class="menu-container">
+        <div class="menu-section active" id="starters">
+            <!-- Menu items will be added dynamically -->
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
